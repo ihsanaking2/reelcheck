@@ -9,7 +9,7 @@ Thanks for helping! Bug reports, ideas, docs fixes and code are all welcome. Fir
 
 ## Set up
 
-You need Python 3.9+ and ffmpeg with ffprobe.
+You need Python 3.10+ and ffmpeg with ffprobe.
 
 ```bash
 git clone https://github.com/<your-fork>/reelcheck

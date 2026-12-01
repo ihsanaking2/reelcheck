@@ -20,7 +20,7 @@ No Python dependencies beyond the standard library. You only need `ffmpeg` and `
 
 ## Install
 
-You need Python 3.9 or newer and ffmpeg (with ffprobe) on your `PATH`.
+You need Python 3.10 or newer and ffmpeg (with ffprobe) on your `PATH`.
 
 ```bash
 git clone https://github.com/ihsanaking2/reelcheck
